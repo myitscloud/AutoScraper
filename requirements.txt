@@ -8,4 +8,4 @@ openai==1.23.2
 protobuf==3.20.0
 Requests==2.31.0
 together==1.1.2
-tqdm==4.66.2
+tqdm==4.66.3
